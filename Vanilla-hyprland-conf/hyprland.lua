@@ -22,7 +22,7 @@
 
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 hl.monitor({
-    output   = "eDP-2",
+    output   = "eDP-1",
     mode     = "1920x1080@144",
     position = "0x180",
     scale    = "1.50",
