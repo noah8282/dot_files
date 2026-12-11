@@ -7,7 +7,7 @@ local omarchy_monitor_scale = 1
 hl.env("GDK_SCALE", tostring(omarchy_gdk_scale))
 
 -- Laptop display
-hl.monitor({ output = "eDP-2", mode = "1920x1080@144", position = "0x180", scale = 1.50 })
+hl.monitor({ output = "eDP-1", mode = "1920x1080@144", position = "0x180", scale = 1.50 })
 
 -- External monitor
 hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@119.88", position = "1280x0", scale = 1 })
